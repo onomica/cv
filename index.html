@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anton Sobaleu — Senior PHP / Go Developer</title>
-  <meta name="description" content="Anton Sobaleu — Senior PHP / Go Developer, Magento 2 (Adobe Commerce) Specialist. 6+ years in e-commerce backend, payment integrations, and Go microservices.">
+  <title>Anton Sobaleu — Senior Full-Stack Developer, AI Integration</title>
+  <meta name="description" content="Anton Sobaleu — Senior Full-Stack Developer, AI Integration. 6+ years in backend engineering: Go microservices, AI agents and RAG systems, payment integrations, and e-commerce platforms.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📄</text></svg>">
   <style>
     :root {
@@ -201,6 +201,13 @@
       top: 0;
       color: var(--text);
     }
+    ul.bullets .label { font-weight: 700; }
+    p.job-group {
+      margin: 8px 0 2px;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 13px;
+    }
     ul.bullets.nested {
       padding-left: 22px;
       margin-top: 2px;
@@ -239,6 +246,21 @@
     }
 
     @media print {
+      @page { size: A4; margin: 10mm; }
+      body { font-size: 8.5pt; }
+      .header h1 { font-size: 20pt; }
+      .header .subtitle { font-size: 10pt; margin-bottom: 0; }
+      p.summary, .skill-row, .simple-row, ul.bullets li, .job-context,
+      ul.bullets, ul.bullets.nested, p.job-group, .job-head .role, .job-head .company,
+      .job-head .dates { font-size: 8.5pt !important; line-height: 1.3 !important; }
+      h2.section { font-size: 9pt; margin: 9px 0 4px; }
+      .job { margin-top: 5px; }
+      .job-head { margin-bottom: 0; }
+      p.job-group { margin: 3px 0 0; }
+      ul.bullets li { margin-bottom: 0; }
+      .job-context { margin-bottom: 2px; }
+      .skill-row, .simple-row { margin-bottom: 1px; }
+      .paper { padding: 0; }
       body {
         background: #fff;
         padding: 0;
@@ -273,9 +295,9 @@
       <div>
         <h1>Anton Sobaleu</h1>
         <div class="subtitle">
-          Senior PHP / Go Developer
+          Senior Full-Stack Developer
           <span class="dot">•</span>
-          Magento 2 (Adobe Commerce) Specialist
+          AI Integration &amp; Automation
         </div>
         <ul class="contact">
           <li>
@@ -290,7 +312,7 @@
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
               <polyline points="22,6 12,13 2,6"/>
             </svg>
-            <a href="mailto:zolip4toxa@gmail.com">zolip4toxa@gmail.com</a>
+            <a href="mailto:anton.sobaleu@gmail.com">anton.sobaleu@gmail.com</a>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -312,28 +334,34 @@
           </li>
         </ul>
       </div>
-      <img class="photo" src="photo.jpg" alt="Anton Sobaleu" loading="lazy">
     </header>
 
     <h2 class="section">Professional Summary</h2>
     <p class="summary">
-      Backend engineer with 6+ years of experience building and maintaining web and e-commerce systems,
-      with deep expertise in PHP/Symfony, Magento 2 (Adobe Commerce) and growing focus on Go microservices.
-      Specialized in payment integrations, multi-tenant platforms, high-load data processing, and cross-platform
-      e-commerce plugin development. Delivered production plugins for 5 major e-commerce platforms, integrated
-      multiple payment providers, and built Go services processing analytics data into ClickHouse.
+      Full-stack engineer with 6+ years of experience building web and e-commerce systems. Focus on Go
+      microservices and data processing pipelines, complemented by deep expertise in PHP/Symfony and Magento 2
+      (Adobe Commerce). Recently focused on applied AI: connecting LLMs to business systems, building RAG pipelines
+      over internal knowledge bases, and integrating models through APIs into production products. Delivered
+      production plugins for 5 major e-commerce platforms, integrated multiple payment providers, and built Go
+      services processing 5k+ events per day of analytics data into ClickHouse.
     </p>
 
+    <h2 class="section">AI Integration &amp; Automation</h2>
+    <p class="skill-row"><span class="label">Models &amp; tools:</span> Claude, GPT, Gemini, DeepSeek, Llama and Orca (locally via Ollama), Claude Code, custom MCP tools</p>
+    <p class="skill-row"><span class="label">Practices:</span> multi-agent orchestration, RAG, few-shot prompting, guardrails, human-in-the-loop review</p>
+
     <h2 class="section">Technical Skills</h2>
-    <p class="skill-row"><span class="label">Languages:</span> PHP 7/8, Go (Golang), JavaScript, TypeScript, HTML, CSS, SQL</p>
+    <p class="skill-row"><span class="label">Languages:</span> Go (Golang), PHP 7/8, JavaScript, TypeScript, HTML, CSS, SQL</p>
     <p class="skill-row"><span class="label">E-commerce &amp; CMS Platforms:</span> Magento 2 / Adobe Commerce (incl. Hyvä theme), Shopware 6, WooCommerce, PrestaShop, OpenCart, Sulu CMS 3</p>
     <p class="skill-row"><span class="label">Frameworks &amp; Libraries:</span> Symfony 6/7, Doctrine ORM, Twig, Symfony UX (Stimulus, Turbo, Live Components), FrankenPHP, Gin (Go), React, Vue.js, Node.js, Bootstrap 5, jQuery, Knockout.js</p>
     <p class="skill-row"><span class="label">APIs &amp; Communication:</span> GraphQL, REST API, RabbitMQ, Webhooks, gRPC basics</p>
-    <p class="skill-row"><span class="label">Databases &amp; Storage:</span> MySQL, Redis, ClickHouse</p>
+    <p class="skill-row"><span class="label">Databases &amp; Storage:</span> PostgreSQL, MySQL, Redis, ClickHouse, vector databases</p>
     <p class="skill-row"><span class="label">Cloud &amp; Infrastructure:</span> GCP (Cloud Run, Pub/Sub, Compute Engine, Maps, reCAPTCHA), Docker, docker-compose, Nginx, Linux</p>
     <p class="skill-row"><span class="label">CI/CD &amp; Monitoring:</span> GitLab CI, GitHub Actions, Grafana, Prometheus</p>
     <p class="skill-row"><span class="label">Testing:</span> PHPUnit, integration tests, Playwright, end-to-end testing; Go testing package, testify, table-driven tests</p>
-    <p class="skill-row"><span class="label">Practices &amp; Architecture:</span> SOLID, DRY, KISS, Design Patterns, DDD (layered: Domain / Application / Infrastructure), TDD, code review, performance profiling (Xdebug, PHPStan, PHP-CS-Fixer)</p>
+    <p class="skill-row"><span class="label">Practices &amp; Architecture:</span> SOLID, DRY, KISS, Design Patterns, DDD (layered: Domain / Application / Infrastructure), TDD, code review</p>
+    <p class="skill-row"><span class="label">Code Quality:</span> PHPStan (static analysis), PHP-CS-Fixer (code style)</p>
+    <p class="skill-row"><span class="label">Profiling:</span> Xdebug (performance profiling and debugging)</p>
 
     <h2 class="section">Work Experience</h2>
 
@@ -344,14 +372,21 @@
         <div class="dates">January 2026 — Present</div>
       </div>
       <p class="job-context">
-        Multi-tenant web portal for childcare facilities (Betreuungsstätten) — a public-facing site for parents
-        and an admin interface for content editors, built on Sulu CMS.
+        Multi-tenant web portal for childcare facilities built on Symfony, with a public parent site and an
+        admin interface for content editors.
       </p>
+      <p class="job-group">Stack and architecture</p>
       <ul class="bullets">
-        <li>Working full-stack on PHP 8.4, Symfony 7, Sulu CMS 3, Doctrine ORM, RabbitMQ, and FrankenPHP.</li>
-        <li>Building Sulu Admin (React-based custom widgets, admin form types, XML templates) and the public site (Twig, Symfony UX — Stimulus, Turbo, Live Components — Bootstrap 5.3, SCSS, AssetMapper).</li>
-        <li>Following a DDD layered architecture (Domain / Application / Infrastructure / UserInterface); maintaining quality with PHPStan, PHP-CS-Fixer, PHPUnit (unit + integration) and Playwright (E2E).</li>
-        <li>Managing infrastructure (Docker Compose, GitLab CI/CD, review apps), handling code reviews, merge conflict resolution, and pipeline verification across parallel feature branches.</li>
+        <li>Working full-stack on PHP 8.4, Symfony 7, Sulu CMS 3, Doctrine ORM, RabbitMQ, and FrankenPHP</li>
+        <li>Building Sulu Admin (React-based custom widgets, admin form types, XML templates) and the public site (Twig, Symfony UX — Stimulus, Turbo, Live Components — Bootstrap 5.3, SCSS, AssetMapper)</li>
+        <li>Following a DDD layered architecture (Domain / Application / Infrastructure / UserInterface); maintaining quality with PHPStan, PHP-CS-Fixer, PHPUnit (unit + integration) and Playwright (E2E)</li>
+        <li>Managing infrastructure (Docker Compose, GitLab CI/CD, review apps), handling code reviews, merge conflict resolution, and pipeline verification across parallel feature branches</li>
+      </ul>
+      <p class="job-group">AI-assisted development</p>
+      <ul class="bullets">
+        <li>Built a local AI code review workflow for a multi-project PHP monorepo with Claude Code: <code>make review</code> runs pre-checks and a branch review against develop, and findings are fixed before merge</li>
+        <li>Maintain project-level AI rules and skills (coding standards, testing conventions, changelog generation, CI pipeline triage) so AI agents follow team conventions</li>
+        <li>Routinely use AI agents for debugging failing Behat pipelines, triaging CI across parallel feature branches and reviewing cross-project changes</li>
       </ul>
     </article>
 
@@ -362,23 +397,34 @@
         <div class="dates">April 2024 — January 2026</div>
       </div>
       <p class="job-context">
-        Noda is a licensed payment provider operating across the EU and UK. I worked on the plugin ecosystem and
-        supporting Go-based backend services.
+        Noda is a licensed payment provider operating across the EU and UK. I worked on the Noda Payment plugin ecosystem, a PHP-based white-label
+        payment platform, and Go microservices.
       </p>
+      <p class="job-group">Payment platform</p>
       <ul class="bullets">
-        <li>Built and shipped official Noda Payment plugins for 5 e-commerce platforms: Magento 2, Shopware 6, WooCommerce, PrestaShop, and OpenCart — including a shared custom SDK to unify the integration layer.</li>
-        <li>Integrated Noda Payment and Stripe into a React-based checkout application.</li>
-        <li>Integrated Noda Payment into the WooCommerce Gutenberg checkout block (Blocks API).</li>
-        <li>Integrated ShipBob fulfillment and QuickBooks Online accounting with Magento 2.</li>
-        <li>
-          Developed Go microservices communicating via RabbitMQ:
-          <ul class="bullets nested">
-            <li>analytics service — scrapers and ingestion pipelines writing processed data into ClickHouse for reporting;</li>
-            <li>email notifications service — consumes a dedicated email queue, renders the appropriate template and dispatches transactional emails;</li>
-            <li>webhook delivery service — receives payment status updates from the core platform and pushes order status changes to merchant stores.</li>
-          </ul>
-        </li>
-        <li>Wrote technical documentation and managed plugin releases across Magento Marketplace, Shopware Store, WordPress.org, PrestaShop Addons, and OpenCart Marketplace.</li>
+        <li>Developed the backend of a white-label payment platform: payment acceptance and payouts (1000+ payments per day), provider routing with fallback cascades, exchange rates, and merchant and trader dashboards</li>
+        <li>Integrated payment providers into the aggregator module: payment order APIs, webhooks with signature verification, status polling, receipt uploads, cancellation and confirmation of transactions</li>
+        <li>Delivered 10+ new integrations end to end within a couple of months, covering multiple payment methods and cross-border payments</li>
+        <li>Maintained live production integrations that handle real money, keeping configuration backward-compatible: mode flags, bank mapping, provider error handling</li>
+        <li>Built platform features: white-label domain management, roles and permissions, withdrawals with 2FA, appeals, transaction and dispute registry, notifications</li>
+      </ul>
+      <p class="job-group">Plugins and e-commerce integrations</p>
+      <ul class="bullets">
+        <li>Built and shipped official Noda Payment plugins for 5 e-commerce platforms (10k+ active installations), including a shared custom SDK to unify the integration layer</li>
+        <li>Built Magento storefront frontend on the Hyvä theme</li>
+      </ul>
+      <p class="job-group">Backend and infrastructure</p>
+      <ul class="bullets">
+        <li>Applied fintech fundamentals (idempotency, amounts in minor units, webhook signature checks, no orphaned orders at providers, safe changes on live traffic) and layered architecture (controller → service → repository), with domain exceptions and static analysis</li>
+        <li>Developed Go microservices communicating via RabbitMQ: an analytics service writing processed data into ClickHouse for reporting, and a webhook delivery service pushing payment status updates to merchant stores</li>
+        <li>Built Go services with Gin and gRPC, covered with table-driven tests (Go testing package, testify) and applied TDD</li>
+        <li>Deployed services on GCP (Cloud Run, Pub/Sub, Compute Engine), integrated Google Maps and reCAPTCHA, and monitored services with Grafana and Prometheus</li>
+      </ul>
+      <p class="job-group">AI software factory</p>
+      <ul class="bullets">
+        <li>Built a six-agent AI pipeline covering task analysis, planning, implementation, security testing, testing (test authoring and independent testing), and reporting; each step was routed to the most cost-effective model</li>
+        <li>Agents worked from shared skills and a rule base; recurring code review feedback was turned into rules so mistakes were not repeated</li>
+        <li>Cut delivery time for provider integrations and fixes from days to hours (15–20 tasks per week), while I owned design decisions and final review</li>
       </ul>
     </article>
 
@@ -425,6 +471,18 @@
         <li>Resolved technical issues in customers' codebases via the support ticket system; delivered tailored solutions and bug fixes.</li>
         <li>Refactored legacy extension code, profiled performance bottlenecks, and optimized SQL queries.</li>
         <li>Built new custom extensions and integrations on top of existing Amasty products.</li>
+      </ul>
+    </article>
+
+    <h2 class="section">Projects</h2>
+    <article class="job">
+      <div class="job-head">
+        <div><span class="role">AI Chatbot for Request Intake</span> <span class="em">—</span> <span class="company">Personal project</span></div>
+      </div>
+      <ul class="bullets">
+        <li>RAG-based chatbot for request intake and processing, grounded in documents, price tables and current data; designed the intake flow</li>
+        <li>Few-shot prompting with real responses; strict boundaries on what the bot may and may not answer</li>
+        <li>Integrations with CRM, YouTrack and Google Sheets</li>
       </ul>
     </article>
 
